@@ -61,7 +61,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 # Step 1: Read the image and convert the image into RGB
-image = cv2.imread('midhun.jpg')  # Replace with your image path
+image = cv2.imread('kiran.png')  # Replace with your image path
 image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
 # Step 2: Display the original image
 plt.imshow(image_rgb)
@@ -90,7 +90,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 # Step 1: Read the image and convert it to RGB for displaying
-image = cv2.imread('midhun.jpeg')  # Replace with your actual image file path
+image = cv2.imread('kiran.png')  # Replace with your actual image file path
 image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)  # Convert BGR to RGB
 # Original Image
 plt.imshow(image_rgb)
@@ -135,7 +135,7 @@ class_labels = {0: 'background', 1: 'aeroplane', 2: 'bicycle', 3: 'bird', 4: 'bo
                 12: 'dog', 13: 'horse', 14: 'motorbike', 15: 'person', 16: 'pottedplant', 17: 'sheep',
                 18: 'sofa', 19: 'train', 20: 'tvmonitor'}
 # Step 5: Read the image
-image = cv2.imread('midhun.jpeg')  # Replace with your image path
+image = cv2.imread('kiran.png')  # Replace with your image path
 (h, w) = image.shape[:2]
 # Convert image to RGB for displaying with Matplotlib
 image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
